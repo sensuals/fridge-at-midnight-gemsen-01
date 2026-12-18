@@ -7,8 +7,8 @@ so every run in the no-network sandbox writes the same bytes.
 from pathlib import Path
 
 ENTRY = (
-    "I opened the fridge at midnight, took one grape, "
-    "then stood there eating eleven more like the first was a free sample."
+    "At midnight I open the fridge in total silence, "
+    "then my knees announce my location to the entire house."
 )
 DESTINATION = Path("/output/entry.txt")
 MAX_CHARS = 280
